@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://t3entgarth-afk.github.io/Lucrative-living-/sitemap.xml

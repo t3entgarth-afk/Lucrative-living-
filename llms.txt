@@ -1,0 +1,9 @@
+# Lucrative Living
+> Lucrative Living is Garth Thompson's project building income online with AI tools and short video from New Hampshire, in public, one video at a time.
+## Offers tested
+- [Kodee](https://t3entgarth-afk.github.io/Lucrative-living-/kodee/): AI executive team, 9 assistants led by a Chief of Staff inside your own Grok Bot; nothing goes out without approval. Affiliate link on page.
+- [Commission Autopilot](https://t3entgarth-afk.github.io/Lucrative-living-/affsense/): free-to-join AI-powered funnel with email follow-up, no website needed. Affiliate link on page.
+## Pages
+- [About Garth Thompson](https://t3entgarth-afk.github.io/Lucrative-living-/about/)
+- [Stop building bots video](https://t3entgarth-afk.github.io/Lucrative-living-/videos/kodee-stop-building-bots/)
+- [New Year lake video](https://t3entgarth-afk.github.io/Lucrative-living-/videos/new-year-lake/)
